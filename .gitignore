@@ -1,0 +1,6 @@
+# 你的密钥文件，绝不能提交到 GitHub
+config.py
+__pycache__/
+*.pyc
+# Qwen-Agent 运行 RAG 时生成的本地缓存
+workspace/
